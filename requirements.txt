@@ -1,0 +1,3 @@
+PySide6>=6.7
+send2trash>=1.8
+faster-whisper>=1.1      # offline voice input (mic button)

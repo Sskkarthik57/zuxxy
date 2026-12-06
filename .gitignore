@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime data (Zuxxy keeps these in %LOCALAPPDATA%\TidyBot, but just in case)
+*.log
+journal.json
+tidy.ico
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
